@@ -7,7 +7,7 @@ export default {
             "techs": ["React.js", "Node.js", "Express.js", "MongoDB"],
             "image": "articles-submission.webp",
             "github": "https://github.com/Subrata2402/Journal-Article-Submission",
-            "live": "http://articlesubmission.darboux.live/"
+            "live": "https://articlesubmission.clipboux.online/"
         },
         {
             "id": 2,

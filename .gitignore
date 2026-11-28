@@ -27,7 +27,4 @@ dist-ssr
 package-lock.json
 yarn.lock
 .firebaserc
-firebase.json
 .firebase/*
-public/certificates/*
-public/resume.pdf
