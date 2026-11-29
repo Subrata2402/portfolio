@@ -10,8 +10,8 @@ const certificatesData = [
         title: "VU Codefest 2023",
         issuer: "Vidyasagar University (Computer Science)",
         issueDate: "March 23, 2023",
-        image: "certificates/vu-codefest.jpg",
-        downloadPath: "/public/certificates/vu-codefest.jpg",
+        image: "/certificates/vu-codefest.jpg",
+        downloadPath: "/certificates/vu-codefest.jpg",
         category: "Competition",
         description: "Participated in university-level coding competition"
     },
@@ -20,8 +20,8 @@ const certificatesData = [
         title: "Java Programming",
         issuer: "Great Learning Academy",
         issueDate: "February 12, 2023",
-        image: "certificates/java-programming.png",
-        downloadPath: "/public/certificates/java-programming.png",
+        image: "/certificates/java-programming.png",
+        downloadPath: "/certificates/java-programming.png",
         category: "Programming",
         description: "Comprehensive Java programming course completion"
     },
@@ -30,8 +30,8 @@ const certificatesData = [
         title: "Python Fundamentals",
         issuer: "Great Learning Academy",
         issueDate: "April 23, 2023",
-        image: "certificates/python-fundamentals-for-beginners.png",
-        downloadPath: "/public/certificates/python-fundamentals-for-beginners.png",
+        image: "/certificates/python-fundamentals-for-beginners.png",
+        downloadPath: "/certificates/python-fundamentals-for-beginners.png",
         category: "Programming",
         description: "Python fundamentals and core concepts"
     },
@@ -40,8 +40,8 @@ const certificatesData = [
         title: "Introduction to Python",
         issuer: "Skill Academy",
         issueDate: "August 20, 2022",
-        image: "certificates/python-skill-academy.jpg",
-        downloadPath: "/public/certificates/python-skill-academy.jpg",
+        image: "/certificates/python-skill-academy.jpg",
+        downloadPath: "/certificates/python-skill-academy.jpg",
         category: "Programming",
         description: "Basic Python programming concepts and syntax"
     },
@@ -50,8 +50,8 @@ const certificatesData = [
         title: "HTML Tutorial",
         issuer: "Skill Academy",
         issueDate: "September 04, 2022",
-        image: "certificates/html-tutorial.jpg",
-        downloadPath: "/public/certificates/html-tutorial.jpg",
+        image: "/certificates/html-tutorial.jpg",
+        downloadPath: "/certificates/html-tutorial.jpg",
         category: "Web Development",
         description: "HTML markup language fundamentals"
     },
@@ -60,8 +60,8 @@ const certificatesData = [
         title: "Python Core",
         issuer: "Sololearn",
         issueDate: "September 17, 2022",
-        image: "certificates/python-core.png",
-        downloadPath: "/public/certificates/python-core.png",
+        image: "/certificates/python-core.png",
+        downloadPath: "/certificates/python-core.png",
         category: "Programming",
         description: "Advanced Python core concepts and practices"
     }
