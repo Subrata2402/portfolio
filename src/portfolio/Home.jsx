@@ -147,7 +147,7 @@ function Home() {
                                 <FaEnvelope />
                                 <span>Hire Me</span>
                             </a>
-                            <a href="public/resume.pdf" target="_blank" rel="noreferrer" download className="btn secondary-btn">
+                            <a href="/resume.pdf" target="_blank" rel="noreferrer" download="resume.pdf" className="btn secondary-btn">
                                 <FaDownload />
                                 <span>Download CV</span>
                             </a>
